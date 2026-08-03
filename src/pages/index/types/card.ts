@@ -14,7 +14,7 @@ export interface CardDTO {
     promoted_at?: string
     slug: string
     sponsorship?: string
-    tags: Tag[]
+    tags?: Tag[]
     topic_submissions: any
     updated_at: string
     urls: Url
@@ -30,7 +30,7 @@ interface Link {
 }
 
 export interface Tag {
-    source: {
+    source?: {
         ancestry: any
         cover_photo: any
         description: string
@@ -40,7 +40,7 @@ export interface Tag {
         title: string
     }
     title: string
-    type: string
+    type?: string
 }
 
 interface Url {

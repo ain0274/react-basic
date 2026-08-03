@@ -1,6 +1,6 @@
 import 'react-simple-toasts/dist/style.css';
 import 'react-simple-toasts/dist/theme/dark.css'
-import type { CardDTO } from '@/pages/index/types/card'
+import type { CardDTO, Tag } from '@/pages/index/types/card'
 import styles from './DetailDialog.module.scss'
 import { useEffect, useState } from 'react'
 import toast, {toastConfig} from 'react-simple-toasts'
@@ -120,7 +120,13 @@ function DetailDialog({ data, handleDialog }: Props) {
                         <span className={styles.infoBox__item__value}>{data.likes}</span>
                     </div>
                     <div className={styles.tagBox}>
-                        <div className={styles.tagBox__tag}>태그 데이터</div>
+                        {data.tags?.map((tag: Tag) => {
+                            return (
+                                <div className={styles.tagBox__tag} key={tag.title}>
+                                    {tag.title}
+                                </div>
+                            )
+                        })}
                     </div>
                 </div>
             </div>
