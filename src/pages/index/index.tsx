@@ -6,7 +6,7 @@ import CommonHeader from "@/components/common/header/CommonHeader"
 import CommonNav from "@/components/common/navigation/CommonNav"
 import CommonSearchBar from "@/components/common/searchBar/CommonSearchBar"
 import Card from "./components/Card"
-import Loading from "./components/loading"
+import Loading from "./components/Loading"
 // CSS
 import styles from "./styles/index.module.scss"
 import type { CardDTO } from "./types/card"

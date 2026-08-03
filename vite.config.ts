@@ -24,8 +24,7 @@ export default defineConfig({
     css: {
         preprocessorOptions: {
             scss: {
-                additionalData: `@import "main.scss";`,
-                includePaths: [scssStylesPath], // legacy API
+                additionalData: `@use "main.scss" as *;`,
                 loadPaths: [scssStylesPath],    // modern API
             },
         },
